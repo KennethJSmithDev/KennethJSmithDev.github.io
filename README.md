@@ -1,7 +1,5 @@
-# Kenneth J. Smith · Portfolio front door
+# KennethJSmithDev.github.io
 
-[Open the site](https://kennethjsmithdev.github.io/) for links to Doc's Lab, SNAFU Gaming, LinkedIn, and the GitHub portfolio.
+A lightweight, responsive personal front door for Kenneth J. Smith. It links to Doc’s Lab, SNAFU Gaming, LinkedIn, and the GitHub portfolio. The Doc’s Lab button keeps the existing Azure Static Web App destination. GitHub Sponsors can be added after approval.
 
-## Preview locally
-
-Open [index.html](index.html) in a browser. This static site uses [styles.css](styles.css) and has no build dependencies. Change destinations in `index.html`; the README does not control what visitors see on the live site.
+The page is plain HTML and CSS with no build dependencies.
