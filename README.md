@@ -4,6 +4,7 @@ Public, mobile-first personal landing page. Plain HTML, CSS and JavaScript with 
 
 - `index.html`: landing page, public links, dated recognition and [active GitHub Sponsors](https://github.com/sponsors/KennethJSmithDev).
 - `achievements.html`: interactive HARlographic deck with source-linked achievements.
+- `resume.html` and `resume.css`: public-source professional profile, linked from the landing page; no unpublished work.
 - `hardeck.js`: loads only the curated, public `KennethJSmithDev/KennethJSmithDev` `achievements.public.json` manifest. Also reads release metadata exclusively from an explicit public-repository allowlist in that manifest.
 - `hardeck.css`: responsive holographic styling with reduced-motion support.
 - `recognition.css`: small landing-page recognition styles.
