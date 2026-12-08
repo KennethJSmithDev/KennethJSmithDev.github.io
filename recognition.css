@@ -1,0 +1,16 @@
+
+/* InterSystems achievement snapshot: self-hosted, accessible, no third-party iframe. */
+.recognition{margin-top:27px;padding:19px 16px;border:1px solid rgba(114,183,232,.25);border-radius:14px;background:linear-gradient(140deg,rgba(24,41,61,.72),rgba(19,22,39,.7))}
+.recognition-eyebrow{margin:0 0 8px;font-size:9px;letter-spacing:.15em;color:var(--ice)}
+.recognition h2{font-size:20px;letter-spacing:-.02em;margin:0 0 8px}
+.recognition-summary,.recognition-note{font-size:11px;line-height:1.6;color:var(--steel)}
+.recognition-summary{margin:0 0 14px}.recognition-note{margin:14px 0 11px}
+.recognition-stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+.recognition-stats>div{border:1px solid rgba(185,197,214,.2);border-radius:10px;background:rgba(8,12,20,.45);padding:11px 10px;min-width:0}
+.recognition-stats strong{display:block;font-size:clamp(20px,6vw,27px);letter-spacing:-.04em;color:#f4f7fc}
+.recognition-stats span{display:block;font-size:9px;line-height:1.45;color:#aab8ca;margin-top:5px}
+.recognition-links{display:flex;gap:10px;flex-wrap:wrap}
+.recognition-links a{font-size:11px;color:#9fd5ff;text-decoration:underline;text-underline-offset:3px}
+.recognition-links a:focus-visible{outline:2px solid var(--ice);outline-offset:3px}
+
+.sponsor-cta{margin:15px 3px 0;color:#aebbcf;font-size:11px;line-height:1.65}.sponsor-cta a{color:#9fd5ff;text-decoration:underline;text-underline-offset:3px}.sponsor-cta a:focus-visible{outline:2px solid var(--ice);outline-offset:3px}
