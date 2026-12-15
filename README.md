@@ -2,7 +2,7 @@
 
 Public, mobile-first personal landing page. Plain HTML, CSS and JavaScript with no build dependencies.
 
-- `index.html`: landing page, public links, dated recognition and [active GitHub Sponsors](https://github.com/sponsors/KennethJSmithDev).
+- `index.html` and `portfolio.css`: responsive engineering portfolio, public project links, approach, recognition/résumé navigation and contact links. Existing public-source achievement cards remain on `achievements.html`.
 - `achievements.html`: interactive HARlographic deck with source-linked achievements.
 - `resume.html` and `resume.css`: public-source professional profile, linked from the landing page; no unpublished work.
 - `hardeck.js`: loads only the curated, public `KennethJSmithDev/KennethJSmithDev` `achievements.public.json` manifest. Also reads release metadata exclusively from an explicit public-repository allowlist in that manifest.
